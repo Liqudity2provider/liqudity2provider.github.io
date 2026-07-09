@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["RD84U9MA7Q.com.strada.drive"],
+        "components": [
+          { "/": "/strada-site/f/*" }
+        ]
+      }
+    ]
+  }
+}
